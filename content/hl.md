@@ -15,6 +15,7 @@ draft: false
   [L2360D](http://192.168.0.9/)
   [atlas](https://atlas.ripe.net/probes/1002179/)
   [heretic](https://ertc.l0.brj.kz/)
+  [ya-iot](https://iot.quasar.yandex.ru/m/v3/user/devices)
 
 - **manage**:
   [pro](https://pro.brj.kz/)
