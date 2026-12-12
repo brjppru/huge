@@ -13,7 +13,8 @@ draft: false
   [re:cert](https://nca.pki.gov.kz/ua/login.xhtml?lang=ru)
   [knp](https://cabinet.kgd.gov.kz/knp/main/index)
   [np](https://knp.kgd.gov.kz/signin)
-  [IMEI](https://imei.rfs.gov.kz/)
+  [imei1](https://imei.rfs.gov.kz/)
+  [imei2](https://portal.imei.gov.kz/ru)
 
 - **dollor**:
   [kzt](https://onlymir.ru/kzt)
