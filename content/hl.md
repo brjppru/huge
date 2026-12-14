@@ -8,7 +8,6 @@ draft: false
   [gpon](http://192.168.1.1/)
   [gate](http://192.168.0.1/)
   [dhcp](https://dhcp.l0.brj.kz/)
-  [arp](https://arp.l0.brj.kz/)
 
 - **homed**:
   [scan](https://scan.l0.brj.kz/)
