@@ -49,6 +49,9 @@ menu:
     - name: "hl"
       url: "/hl/"
       weight: 30
+    - name: "hl27"
+      url: "/hl27/"
+      weight: 31
     - name: "cl"
       url: "/cl/"
       weight: 40
