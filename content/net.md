@@ -40,6 +40,7 @@ draft: false
   [awsst](https://aws-latency-test.com/)
   [brleak](https://browserleaks.com/)
   [ipleak](https://ipleak.net)
+  [adtest](https://adblock.turtlecute.org/)
   [abuseip](https://www.abuseipdb.com/)
   [wmip](https://whatismy-ipaddress.com/)
 
