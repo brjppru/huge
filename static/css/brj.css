@@ -27,6 +27,11 @@
   margin: 0 2px;
 }
 
+/* PaperMod underlines links inside .md-content, keep them plain */
+.post-content a:not(.anchor) {
+  text-decoration: none;
+}
+
 .post-content a:hover,
 .entry-content a:hover,
 .home-info a:hover {

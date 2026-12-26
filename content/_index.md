@@ -46,7 +46,7 @@ draft: false
 - **warez**:
   [rutracker](https://rutracker.org/)
   [nnm](https://nnmclub.to/)
-  [kino](https://kino.pub/)
+  [kino](https://kino.watch/)
 
 - **plummy**:
   [icon](https://icon-icons.com/)
@@ -55,7 +55,6 @@ draft: false
   [CPU](https://technical.city/ru/cpu/Xeon-X5650-protiv-Core-i3-8130U)
   [5450](https://xeon-e5450.ru/socket-2011-3/e5-2600-v3/)
   [oldxeon](https://oldrigrevive.com/)
-  [phones](https://phonesdata.com/ru/smartphones/apple/iphone-15-pro-5464996/galaxy-a53-5g-5461953/iphone-15-5464969/)
   [fly](https://www.kupibilet.ru/)
 
 - **shop**:
