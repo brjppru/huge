@@ -20,10 +20,14 @@ draft: false
   [wtn](https://watchthenet.com/)
   [radar](https://radar.cloudflare.com/routing)
   [ioda](https://ioda.inetintel.cc.gatech.edu/)
+  [ripedb](https://apps.db.ripe.net/db-web-ui/query)
+  [ripestat](https://stat.ripe.net/)
   [bgpplay](https://stat.ripe.net/bgplay/)
   [hurricane](https://bgp.he.net/)
   [bgp.tools](https://bgp.tools/)
   [RPKI](https://isbgpsafeyet.com/)
+  [ROA](https://rpki-validator.ripe.net/ui/)
+  [IRR](https://irrexplorer.nlnog.net/)
   [peeringdb](https://www.peeringdb.com/)
 
 - **local**:

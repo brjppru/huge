@@ -20,6 +20,7 @@ draft: false
   [kzt](https://onlymir.ru/kzt)
   [mir](https://onlymir.ru/)
   [fin](https://kazfin.info/exchange/)
+  [kurs](https://kurs.kz/)
   [say](https://drugoi.github.io/qazaqsha-soyle/)
 
 - **shop**:
