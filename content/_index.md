@@ -46,6 +46,7 @@ draft: false
 - **warez**:
   [rutracker](https://rutracker.org/)
   [nnm](https://nnmclub.to/)
+  [tmac](https://www.torrentmac.net/)
   [kino](https://kino.watch/)
 
 - **plummy**:
